@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="title">/\ WHEN THE MOUNTAIN CALLS /\</div>
+  <div class="sub">an ASCII roguelike of stance, pack &amp; pursuit — nine regions, one quest, a changed road home</div>
+</header>
+<main>
+  <section class="mapwrap">
+    <div id="regionbar"></div>
+    <pre id="map" aria-label="ASCII map"></pre>
+    <div id="log"></div>
+    <div id="keys">Move <b>←↑↓→ / WASD</b> · bump = strike · <b>B</b> brace · <b>F</b> focus · <b>Q</b> use gear · <b>.</b> wait · <b>1–4</b> drop/swap gear · <b>N</b> new seed · click a tile to step toward it</div>
+  </section>
+  <aside>
+    <div class="panel" id="quest"></div>
+    <div class="panel" id="vitals"></div>
+    <div class="panel warn" id="intent"></div>
+    <div class="panel choice" id="choice"></div>
+    <div class="panel" id="pack"></div>
+    <div class="panel small" id="legend"></div>
+  </aside>
+</main>
+<div id="overlay" hidden></div>
+<footer>Original ASCII art &amp; code — no external assets. Death ends the run. The clue never lies; the pass does change.</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
